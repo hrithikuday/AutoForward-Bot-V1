@@ -1,0 +1,24 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Pyrogram session files (CRITICAL SECURITY RISK)
+*.session
+*.session-journal
+
+# Environment variables
+.env
+
+# Database files
+db.json
+*.db
+*.sqlite
+
+# Logs
+*.log
+TelegramBot.log
+
+# Temporary downloads directory
+downloads/
+temp/
