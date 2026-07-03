@@ -39,10 +39,10 @@ class Translation(object):
   
   ABOUT_TXT = """<b>╭──────❰ 🤖 Bot Details ❱──────〄
 │ 
-│ 🤖 Mʏ Nᴀᴍᴇ : <a href=https://t.me/devganbot>Dev Gagan Botᴛ</a>
+│ 🤖 Mʏ Nᴀᴍᴇ : <a href=https://t.me/XeonModzBot>XeonModz Botᴛ</a>
 │ 👑 ᴏᴡɴᴇʀ : XeonModz
-│ 🤖 ᴜᴘᴅᴀᴛᴇ  : <a href=https://t.me/dev_gagan>devgagan</a>
-│ 📡 ʜᴏsᴛ ᴏɴ : <a href=https://devgagan.in/>Dev Gagan Host</a>
+│ 🤖 ᴜᴘᴅᴀᴛᴇ  : <a href=https://t.me/XeonModz>XeonModz</a>
+│ 📡 ʜᴏsᴛ ᴏɴ : <a href=https://t.me/XeonModz>XeonModz Host</a>
 │ 🗣️ ʟᴀɴɢᴜᴀɢᴇ  : ᴘʏᴛʜᴏɴ 3 
 {python_version}
 │ 📚 ʟɪʙʀᴀʀʏ  : ᴘʏʀᴏɢʀᴀᴍ  

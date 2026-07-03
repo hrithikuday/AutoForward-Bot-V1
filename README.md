@@ -144,5 +144,5 @@ This project is licensed under the [MIT License](LICENSE).
 
 ### 👥 Dev & Support Group
 *   **Owner**: XeonModz
-*   **Updates Channel**: [devgagan](https://t.me/dev_gagan)
-*   **Website**: [devgagan.in](https://devgagan.in)
+*   **Updates Channel**: [XeonModz](https://t.me/XeonModz)
+*   **Support**: [XeonModz](https://t.me/XeonModz)

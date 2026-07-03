@@ -1,2 +1,2 @@
-devgagan1: python main.py
-devgagan2: cp __init__.py src/devgagan/ && cd src && python -m devgagan
+XeonModz1: python main.py
+XeonModz2: cp __init__.py src/XeonModz/ && cd src && python -m XeonModz
